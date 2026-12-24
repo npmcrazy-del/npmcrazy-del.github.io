@@ -1,1 +1,0 @@
-# npmcrazy-del.github.io
